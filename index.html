@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Match</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="game-header">
+        <div class="logo">MEMORY<span>MATCH</span></div>
+        <div class="stats">SCORE: <span id="score">0</span></div>
+    </header>
+
+    <main class="game-container">
+        <div class="grid" id="grid"></div>
+    </main>
+
+    <div id="game-over" class="overlay hidden">
+        <div class="congrats-box">
+            <h1>MATCHED! 🏆</h1>
+            <p>Final Score: <span id="final-score">0</span></p>
+            <button class="btn" onclick="location.reload()">PLAY AGAIN</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
